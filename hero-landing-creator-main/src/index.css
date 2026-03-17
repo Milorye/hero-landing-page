@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap');
+
+@layer base {
+  :root {
+    --background: 30 25% 95%;
+    --foreground: 20 20% 18%;
+    --card: 30 30% 90%;
+    --card-foreground: 20 20% 18%;
+    --popover: 30 30% 90%;
+    --popover-foreground: 20 20% 18%;
+    --primary: 16 70% 55%;
+    --primary-foreground: 30 25% 97%;
+    --secondary: 30 20% 86%;
+    --secondary-foreground: 20 20% 22%;
+    --muted: 30 18% 88%;
+    --muted-foreground: 20 10% 45%;
+    --accent: 35 80% 55%;
+    --accent-foreground: 20 20% 15%;
+    --destructive: 0 60% 50%;
+    --destructive-foreground: 30 25% 97%;
+    --border: 25 15% 80%;
+    --input: 25 15% 80%;
+    --ring: 16 70% 55%;
+    --radius: 0.625rem;
+
+    --font-display: 'DM Sans', sans-serif;
+    --font-mono: 'DM Mono', monospace;
+
+    --shadow-card: 0 2px 8px rgba(120,80,40,0.08), 0 8px 24px rgba(120,80,40,0.06);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-display);
+  }
+}
